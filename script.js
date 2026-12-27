@@ -1,0 +1,1 @@
+const button=document.getElementById("surprise");const note=document.getElementById("note");button.addEventListener("click",()=>{note.classList.toggle("show");button.textContent=note.classList.contains("show")?"KEEP THIS MOMENT ♡":"ONE LAST LITTLE THING ↗"});
